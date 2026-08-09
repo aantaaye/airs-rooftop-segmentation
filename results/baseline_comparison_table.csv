@@ -1,0 +1,5 @@
+Method,IoU,F1-score,Precision,Recall
+FPN,0.882,0.937,0.963,0.913
+FPN + MSFF,0.888,0.941,0.958,0.924
+PSPNet,0.899,0.947,0.961,0.933
+Proposed UNet++ EfficientNet-B5,0.9018,0.9484,0.9301,0.9674

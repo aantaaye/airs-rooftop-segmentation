@@ -1,0 +1,38 @@
+{
+  "inference_mode": "BEST",
+  "stride": 384,
+  "threshold": 0.7,
+  "checkpoint_epoch": 60,
+  "checkpoint_val_iou": 0.9037540974037328,
+  "n_test_images": 95,
+  "total_inference_time_sec": 9841.102756738663,
+  "mean_std_metrics": {
+    "iou": {
+      "mean": 0.8088,
+      "std": 0.2632
+    },
+    "f1": {
+      "mean": 0.8566,
+      "std": 0.2638
+    },
+    "precision": {
+      "mean": 0.8359,
+      "std": 0.2682
+    },
+    "recall": {
+      "mean": 0.888,
+      "std": 0.2545
+    },
+    "accuracy": {
+      "mean": 0.9924,
+      "std": 0.0098
+    }
+  },
+  "global_metrics": {
+    "iou": 0.9018308397179733,
+    "f1": 0.9483817102516728,
+    "precision": 0.930109986451554,
+    "recall": 0.9673858080338672,
+    "accuracy": 0.9923656804210527
+  }
+}

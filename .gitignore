@@ -1,0 +1,49 @@
+.DS_Store
+__pycache__/
+**pycache**/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# AIRS dataset / large imagery
+data/
+dataset/
+datasets/
+*.tif
+*.tiff
+
+# patch caches
+cache/
+patch_cache/
+cached_patches/
+*.npy
+*.npz
+
+# checkpoints
+checkpoints/
+models/
+*.pth
+*.pt
+*.ckpt
+
+# large generated outputs
+outputs/
+predictions/
+
+# archives
+*.zip
+
+# LaTeX temporary files
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+!docs/thesis.pdf
+!logs/*.log
